@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+seo_agent.db
+test.db
+.DS_Store

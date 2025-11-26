@@ -1,0 +1,48 @@
+{
+    "id": "550e8400-e29b-41d4-a716-446655440000",
+    "request": {
+        "topic": "remote work productivity",
+        "target_word_count": 1500,
+        "language": "english"
+    },
+    "status": "completed",
+    "result": {
+        "title": "The Complete Guide to remote work productivity",
+        "content": "# The Complete Guide to remote work productivity\n\n## Introduction\nThis is a generated section about Introduction. It contains relevant information and keywords like remote work productivity, guide.\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n...",
+        "metadata": {
+            "title_tag": "The Complete Guide to remote work productivity | Expert Insights",
+            "meta_description": "Learn everything about remote work productivity in this comprehensive guide. Covers best practices, tools, and future trends."
+        },
+        "keywords_used": [
+            "remote work productivity",
+            "guide",
+            "best practices",
+            "tools",
+            "strategy"
+        ],
+        "internal_links": [
+            {
+                "anchor_text": "related topic",
+                "target_topic": "related-topic"
+            },
+            {
+                "anchor_text": "advanced strategies",
+                "target_topic": "advanced-strategies"
+            }
+        ],
+        "external_references": [
+            {
+                "source": "Industry Report",
+                "url": "https://example.com/report",
+                "context": "Cited in the 'Future Trends' section"
+            },
+            {
+                "source": "Academic Study",
+                "url": "https://edu.org/study",
+                "context": "Referenced for statistical data"
+            }
+        ]
+    },
+    "created_at": "2023-10-27T10:00:00.000000",
+    "error_message": null
+}
